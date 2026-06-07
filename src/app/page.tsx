@@ -143,9 +143,9 @@ export default function LandingPage() {
             {
               id: "member-1",              title: "mn.junaid",              subtitle: "Founder & Chairman",              detail: "A visionary leader passionate about social change and community empowerment.",              imageSrc: "http://img.b2bpic.net/free-photo/smiley-man-therapy-close-up_23-2148928794.jpg",              imageAlt: "Portrait of mn.junaid, Founder & Chairman"},
             {
-              id: "member-2",              title: "Sophia Rodriguez",              subtitle: "Board Member",              detail: "Strategic advisor with expertise in non-profit management and program development.",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-close-window_1098-433.jpg",              imageAlt: "Portrait of Sophia Rodriguez, Board Member"},
+              id: "member-2",              title: "New Member",              subtitle: "Role To Be Announced",              detail: "Exciting new talent joining our team soon!"},
             {
-              id: "member-3",              title: "David Chen",              subtitle: "Program Director",              detail: "Oversees the execution of our core programs, ensuring maximum impact.",              imageSrc: "http://img.b2bpic.net/free-photo/people-doing-volunteer-work-foodbank_23-2149012250.jpg",              imageAlt: "Portrait of David Chen, Program Director"},
+              id: "member-3",              title: "New Member",              subtitle: "Role To Be Announced",              detail: "Exciting new talent joining our team soon!"},
           ]
         },
       ]}
@@ -159,7 +159,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Global Health Initiative",        "Tech for Good Alliance",        "EduCare Foundation",        "Youth Sports Collective",        "Community Aid Network",        "Government Education Dept.",        "Local City Hospitals",        "Innovate Solutions Inc."]}
+        "Global Health Initiative",        "Tech for Good Alliance",        "EduCare Foundation",        "Youth Sports Collective",        "Community Aid Network",        "Government Education Dept.",        "Local City Hospitals",        "Innovate Solutions Inc." ]}
       title="Our Valued Partners"
       description="Collaborating for a greater impact. We are proud to work with leading organizations across various sectors to achieve our mission."
     />
