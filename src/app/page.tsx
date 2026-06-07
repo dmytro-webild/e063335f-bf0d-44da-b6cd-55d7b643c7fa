@@ -63,7 +63,7 @@ export default function LandingPage() {
       <HeroSplitDualMedia
       background={{
         variant: "radial-gradient"}}
-      title="Built on Deep Roots, Growing Strong Futures"
+      title="Empowering Futures, Transforming Communities"
       description="Deep Roots Foundation is a non-profit organization dedicated to transforming lives through Education, IT & AI Technology, Healthcare, Sports, and Community Development. Our mission is to empower individuals, especially children, youth, women, and underprivileged communities, by providing access to knowledge, health services, technology, and opportunities for personal growth."
       tag="Empowering Communities"
       tagAnimation="slide-up"
@@ -76,7 +76,7 @@ export default function LandingPage() {
       buttonAnimation="slide-up"
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EnDZRM2s3ldyXP5iCntSJHgLYP/uploaded-1780805524350-8jqlrspv.jpg",          imageAlt: "Deep Roots Foundation Logo"},
+          imageSrc: "http://img.b2bpic.net/free-photo/diverse-group-people-working-together-community-project_23-2148906755.jpg",          imageAlt: "Diverse group of people working together on a community project"},
         {
           imageSrc: "http://img.b2bpic.net/free-photo/young-couple-using-digital-tablet_1301-5128.jpg",          imageAlt: "Diverse community members smiling"}
       ]}
