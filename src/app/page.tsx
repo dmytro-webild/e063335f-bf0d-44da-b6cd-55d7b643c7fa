@@ -101,7 +101,7 @@ export default function LandingPage() {
       buttonAnimation="slide-up"
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EnDZRM2s3ldyXP5iCntSJHgLYP/uploaded-1780805524350-8jqlrspv.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EnDZRM2s3ldyXP5iCntSJHgLYP/uploaded-1780805524350-8jqlrspv.jpg?_wi=1",
           imageAlt: "Deep Roots Foundation Logo",
         },
         {
@@ -237,7 +237,7 @@ export default function LandingPage() {
               imageAlt: "Portrait of David Chen, Program Director",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EnDZRM2s3ldyXP5iCntSJHgLYP/uploaded-1780805524350-8jqlrspv.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EnDZRM2s3ldyXP5iCntSJHgLYP/uploaded-1780805524350-8jqlrspv.jpg?_wi=2",
           imageAlt: "mn junaid founder chairman professional portrait",
         },
       ]}
